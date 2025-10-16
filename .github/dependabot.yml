@@ -1,0 +1,24 @@
+version: 2
+registries:
+  test-github:
+    type: git
+    url: https://github.com
+    username: Tiwalun
+    password: ${{secrets.GIT_DEPENDABOT_TOKEN}}
+updates:
+  - package-ecosystem: cargo
+    directories:
+      - "/"
+    registries: "*"
+    schedule:
+      interval: "weekly"
+    groups:
+      major-updates:
+        applies-to: version-updates
+        update-types:
+          - "major"
+      minor-patch-updates:
+        applies-to: version-updates
+        update-types:
+          - "minor"
+          - "patch"
