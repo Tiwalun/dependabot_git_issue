@@ -4,5 +4,5 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-env_logger = "0.11.8"
+env_logger = "0.11.9"
 nusb = { git = "https://github.com/erkki-silvola/nusb", rev = "82baba2eeaae80b24f9793d46b0c5370e86125f5", version = "0.2.0" }
